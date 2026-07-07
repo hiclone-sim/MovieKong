@@ -67,4 +67,4 @@ Moviekong - Netflix Language Learner(이하 "본 확장 프로그램")는 넷플
 
 ## 8. 문의처
 
-- 이메일: 89kdsim@gmail.com
+- 이메일: kdsim@hiclone.net
